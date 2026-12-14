@@ -1,0 +1,53 @@
+{
+  "updated_at": "2026-12-14",
+  "packages": [
+    {
+      "id": "nginx-1.26.2",
+      "category": "webserver",
+      "name": "Nginx 1.26.2 (Stabil)",
+      "version": "1.26.2",
+      "tier": "free",
+      "url": "https://nginx.org/download/nginx-1.26.2.zip"
+    },
+    {
+      "id": "php-8.3.14",
+      "category": "php",
+      "name": "PHP 8.3.14 (NTS x64 - LTS)",
+      "version": "8.3.14",
+      "tier": "free",
+      "url": "https://windows.php.net/downloads/releases/php-8.3.14-nts-Win32-vs16-x64.zip"
+    },
+    {
+      "id": "php-8.5.0",
+      "category": "php",
+      "name": "PHP 8.5.0 (NTS x64 - Terbaru)",
+      "version": "8.5.0",
+      "tier": "supporter",
+      "url": "https://windows.php.net/downloads/releases/php-8.5.0-nts-Win32-vs17-x64.zip"
+    },
+    {
+      "id": "mariadb-11.4.4",
+      "category": "mysql",
+      "name": "MariaDB 11.4.4 LTS (Win x64)",
+      "version": "11.4.4",
+      "tier": "free",
+      "url": "https://archive.mariadb.org/mariadb-11.4.4/winx64-packages/mariadb-11.4.4-winx64.zip"
+    },
+    {
+      "id": "postgres-18.7",
+      "category": "postgres",
+      "name": "PostgreSQL 18.7 (Win x64)",
+      "version": "18.7",
+      "tier": "supporter",
+      "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-4-windows-x64-binaries.zip"
+    },
+    {
+      "id": "phpmyadmin-5.2.1",
+      "category": "phpmyadmin",
+      "name": "phpMyAdmin 5.2.1",
+      "version": "5.2.1",
+      "tier": "free",
+      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip"
+    }
+  ]
+}
