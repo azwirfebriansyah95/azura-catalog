@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "packages": [
     {
       "id": "nginx-1.26.2",
@@ -8,6 +8,14 @@
       "version": "1.26.2",
       "tier": "free",
       "url": "https://nginx.org/download/nginx-1.26.2.zip"
+    },
+    {
+      "id": "apache-2.4.72",
+      "category": "webserver",
+      "name": "Apache HTTP Server 2.4.72 (Win64 VS18)",
+      "version": "2.4.72",
+      "tier": "free",
+      "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip"
     },
     {
       "id": "php-8.3.14",
@@ -26,6 +34,22 @@
       "url": "https://windows.php.net/downloads/releases/php-8.5.0-nts-Win32-vs17-x64.zip"
     },
     {
+      "id": "node-v24.22.1",
+      "category": "nodejs",
+      "name": "Node.js 24.22.1 LTS (Win x64)",
+      "version": "24.22.1",
+      "tier": "free",
+      "url": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-win-x64.zip"
+    },
+    {
+      "id": "go1.27.5",
+      "category": "golang",
+      "name": "Go (Golang) 1.27.5 (Win x64)",
+      "version": "1.27.5",
+      "tier": "free",
+      "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip"
+    },
+    {
       "id": "mariadb-11.4.4",
       "category": "mysql",
       "name": "MariaDB 11.4.4 LTS (Win x64)",
@@ -42,12 +66,108 @@
       "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-4-windows-x64-binaries.zip"
     },
     {
+      "id": "mongodb-windows-x86_64-8.0.21",
+      "category": "mongodb",
+      "name": "MongoDB Community 8.0.21 (Win x64)",
+      "version": "8.0.21",
+      "tier": "supporter",
+      "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.21.zip"
+    },
+    {
+      "id": "pocketbase_0.40.6",
+      "category": "pocketbase",
+      "name": "PocketBase 0.40.6 (Win x64)",
+      "version": "0.40.6",
+      "tier": "free",
+      "url": "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_windows_amd64.zip"
+    },
+    {
       "id": "phpmyadmin-5.2.1",
       "category": "phpmyadmin",
       "name": "phpMyAdmin 5.2.1",
       "version": "5.2.1",
       "tier": "free",
       "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip"
+    },
+    {
+      "id": "phpmyadmin-5.3.0",
+      "category": "phpmyadmin",
+      "name": "phpMyAdmin 5.3.0",
+      "version": "5.3.0",
+      "tier": "supporter",
+      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.3.0/phpMyAdmin-5.3.0-all-languages.zip"
+    },
+    {
+      "id": "dbeaver-ce-26.3.0",
+      "category": "tools",
+      "name": "DBeaver Community 26.3.0 (Win x64)",
+      "version": "26.3.0",
+      "tier": "free",
+      "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip"
+    },
+    {
+      "id": "vscode-portable-x64",
+      "category": "tools",
+      "name": "Visual Studio Code Portable (Win x64)",
+      "version": "latest",
+      "tier": "free",
+      "url": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-archive"
+    },
+    {
+      "id": "wordpress",
+      "category": "webapp",
+      "name": "WordPress (CMS)",
+      "version": "7.2",
+      "tier": "free",
+      "url": "https://wordpress.org/latest.zip"
+    },
+    {
+      "id": "joomla",
+      "category": "webapp",
+      "name": "Joomla! (CMS)",
+      "version": "6.2.2",
+      "tier": "free",
+      "url": "https://github.com/joomla/joomla-cms/releases/download/6.2.2/Joomla_6.2.2-Stable-Full_Package.zip"
+    },
+    {
+      "id": "drupal",
+      "category": "webapp",
+      "name": "Drupal (CMS)",
+      "version": "11.x",
+      "tier": "free",
+      "url": "https://www.drupal.org/download-latest/zip"
+    },
+    {
+      "id": "prestashop",
+      "category": "webapp",
+      "name": "PrestaShop (E-Commerce)",
+      "version": "8.2.7",
+      "tier": "supporter",
+      "url": "https://github.com/PrestaShop/PrestaShop/releases/download/8.2.7/prestashop_8.2.7.zip"
+    },
+    {
+      "id": "grav",
+      "category": "webapp",
+      "name": "Grav (Flat-File CMS)",
+      "version": "2.0.x",
+      "tier": "free",
+      "url": "https://getgrav.org/download/core/grav-admin/latest"
+    },
+    {
+      "id": "ghost",
+      "category": "webapp",
+      "name": "Ghost (Node.js Publishing CMS)",
+      "version": "6.83.0",
+      "tier": "supporter",
+      "url": "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.83.0.zip"
+    },
+    {
+      "id": "craft-cms",
+      "category": "webapp",
+      "name": "Craft CMS",
+      "version": "5.x",
+      "tier": "supporter",
+      "url": "https://craftcms.com/latest.zip?accept_license=yes"
     }
   ]
 }
