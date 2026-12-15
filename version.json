@@ -1,1 +1,6 @@
-
+{
+  "latest_version": "2.1.0",
+  "release_date": "2027-01-20",
+  "download_url": "https://github.com/azwirfebriansyah95/azura-catalog/releases/download/v2.1.0/Azura.exe",
+  "changelog": "- Peningkatan performa ServiceOrchestrator\n- Dukungan PHP 8.5 & MariaDB terbaru\n- Perbaikan deteksi port otomatis"
+}
