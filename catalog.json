@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "packages": [
-    {
-      "id": "nginx-1.26.2",
-      "category": "webserver",
-      "name": "Nginx 1.26.2 (Stabil)",
-      "version": "1.26.2",
-      "tier": "free",
-      "url": "https://nginx.org/download/nginx-1.26.2.zip"
-    },
     {
       "id": "apache-2.4.72",
       "category": "webserver",
@@ -18,13 +10,14 @@
       "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip"
     },
     {
-      "id": "php-8.3.14",
-      "category": "php",
-      "name": "PHP 8.3.14 (NTS x64 - LTS)",
-      "version": "8.3.14",
+      "id": "nginx-1.26.2",
+      "category": "webserver",
+      "name": "Nginx 1.26.2 (Stabil)",
+      "version": "1.26.2",
       "tier": "free",
-      "url": "https://windows.php.net/downloads/releases/archives/php-8.3.14-nts-Win32-vs16-x64.zip"
+      "url": "https://nginx.org/download/nginx-1.26.2.zip"
     },
+
     {
       "id": "php-8.5.0",
       "category": "php",
@@ -34,6 +27,15 @@
       "url": "https://windows.php.net/downloads/releases/php-8.5.0-nts-Win32-vs17-x64.zip"
     },
     {
+      "id": "php-8.3.14",
+      "category": "php",
+      "name": "PHP 8.3.14 (NTS x64 - LTS)",
+      "version": "8.3.14",
+      "tier": "free",
+      "url": "https://windows.php.net/downloads/releases/archives/php-8.3.14-nts-Win32-vs16-x64.zip"
+    },
+
+    {
       "id": "node-v24.22.1",
       "category": "nodejs",
       "name": "Node.js 24.22.1 LTS (Win x64)",
@@ -41,6 +43,7 @@
       "tier": "free",
       "url": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-win-x64.zip"
     },
+
     {
       "id": "go1.27.5",
       "category": "golang",
@@ -49,6 +52,7 @@
       "tier": "free",
       "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip"
     },
+
     {
       "id": "mariadb-11.4.4",
       "category": "mysql",
@@ -57,6 +61,7 @@
       "tier": "free",
       "url": "https://archive.mariadb.org/mariadb-11.4.4/winx64-packages/mariadb-11.4.4-winx64.zip"
     },
+
     {
       "id": "postgres-18.7",
       "category": "postgres",
@@ -65,6 +70,7 @@
       "tier": "supporter",
       "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-4-windows-x64-binaries.zip"
     },
+
     {
       "id": "mongodb-windows-x86_64-8.0.21",
       "category": "mongodb",
@@ -73,6 +79,7 @@
       "tier": "supporter",
       "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.21.zip"
     },
+
     {
       "id": "pocketbase_0.40.6",
       "category": "pocketbase",
@@ -81,14 +88,7 @@
       "tier": "free",
       "url": "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_windows_amd64.zip"
     },
-    {
-      "id": "phpmyadmin-5.2.1",
-      "category": "phpmyadmin",
-      "name": "phpMyAdmin 5.2.1",
-      "version": "5.2.1",
-      "tier": "free",
-      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip"
-    },
+
     {
       "id": "phpmyadmin-5.3.0",
       "category": "phpmyadmin",
@@ -98,13 +98,14 @@
       "url": "https://files.phpmyadmin.net/phpMyAdmin/5.3.0/phpMyAdmin-5.3.0-all-languages.zip"
     },
     {
-      "id": "dbeaver-ce-26.3.0",
-      "category": "tools",
-      "name": "DBeaver Community 26.3.0 (Win x64)",
-      "version": "26.3.0",
+      "id": "phpmyadmin-5.2.1",
+      "category": "phpmyadmin",
+      "name": "phpMyAdmin 5.2.1",
+      "version": "5.2.1",
       "tier": "free",
-      "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip"
+      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip"
     },
+
     {
       "id": "vscode-portable-x64",
       "category": "tools",
@@ -114,21 +115,14 @@
       "url": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-archive"
     },
     {
-      "id": "wordpress",
-      "category": "webapp",
-      "name": "WordPress (CMS)",
-      "version": "7.2",
+      "id": "dbeaver-ce-26.3.0",
+      "category": "tools",
+      "name": "DBeaver Community 26.3.0 (Win x64)",
+      "version": "26.3.0",
       "tier": "free",
-      "url": "https://wordpress.org/latest.zip"
+      "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip"
     },
-    {
-      "id": "joomla",
-      "category": "webapp",
-      "name": "Joomla! (CMS)",
-      "version": "6.2.2",
-      "tier": "free",
-      "url": "https://github.com/joomla/joomla-cms/releases/download/6.2.2/Joomla_6.2.2-Stable-Full_Package.zip"
-    },
+
     {
       "id": "drupal",
       "category": "webapp",
@@ -146,12 +140,12 @@
       "url": "https://github.com/PrestaShop/PrestaShop/releases/download/8.2.7/prestashop_8.2.7.zip"
     },
     {
-      "id": "grav",
+      "id": "wordpress",
       "category": "webapp",
-      "name": "Grav (Flat-File CMS)",
-      "version": "2.0.x",
+      "name": "WordPress (CMS)",
+      "version": "7.2",
       "tier": "free",
-      "url": "https://getgrav.org/download/core/grav-admin/latest"
+      "url": "https://wordpress.org/latest.zip"
     },
     {
       "id": "ghost",
@@ -162,12 +156,28 @@
       "url": "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.83.0.zip"
     },
     {
+      "id": "joomla",
+      "category": "webapp",
+      "name": "Joomla! (CMS)",
+      "version": "6.2.2",
+      "tier": "free",
+      "url": "https://github.com/joomla/joomla-cms/releases/download/6.2.2/Joomla_6.2.2-Stable-Full_Package.zip"
+    },
+    {
       "id": "craft-cms",
       "category": "webapp",
       "name": "Craft CMS",
       "version": "5.x",
       "tier": "supporter",
       "url": "https://craftcms.com/latest.zip?accept_license=yes"
+    },
+    {
+      "id": "grav",
+      "category": "webapp",
+      "name": "Grav (Flat-File CMS)",
+      "version": "2.0.x",
+      "tier": "free",
+      "url": "https://getgrav.org/download/core/grav-admin/latest"
     }
   ]
 }
