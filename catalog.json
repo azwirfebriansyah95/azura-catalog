@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "packages": [
     {
       "id": "apache-2.4.72",
@@ -17,7 +17,6 @@
       "tier": "free",
       "url": "https://nginx.org/download/nginx-1.26.2.zip"
     },
-
     {
       "id": "php-8.5.0",
       "category": "php",
@@ -50,7 +49,6 @@
       "tier": "free",
       "url": "https://windows.php.net/downloads/releases/archives/php-8.1.<patch>-nts-Win32-vs16-x64.zip"
     },
-
     {
       "id": "node-v24.22.1",
       "category": "nodejs",
@@ -59,7 +57,6 @@
       "tier": "free",
       "url": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-win-x64.zip"
     },
-
     {
       "id": "go1.27.5",
       "category": "golang",
@@ -68,7 +65,6 @@
       "tier": "free",
       "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip"
     },
-
     {
       "id": "mariadb-11.4.4",
       "category": "mysql",
@@ -77,7 +73,6 @@
       "tier": "free",
       "url": "https://archive.mariadb.org/mariadb-11.4.4/winx64-packages/mariadb-11.4.4-winx64.zip"
     },
-
     {
       "id": "postgres-18.7",
       "category": "postgres",
@@ -86,7 +81,6 @@
       "tier": "supporter",
       "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-4-windows-x64-binaries.zip"
     },
-
     {
       "id": "mongodb-windows-x86_64-8.0.21",
       "category": "mongodb",
@@ -95,7 +89,6 @@
       "tier": "supporter",
       "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.21.zip"
     },
-
     {
       "id": "pocketbase_0.40.6",
       "category": "pocketbase",
@@ -104,7 +97,6 @@
       "tier": "free",
       "url": "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_windows_amd64.zip"
     },
-
     {
       "id": "phpmyadmin-5.3.0",
       "category": "phpmyadmin",
@@ -121,7 +113,6 @@
       "tier": "free",
       "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip"
     },
-
     {
       "id": "vscode-portable-x64",
       "category": "tools",
@@ -146,7 +137,46 @@
       "tier": "free",
       "url": "external://https://desktop.github.com/"
     },
-
+    {
+      "id": "mingit-win64",
+      "category": "tools",
+      "name": "MinGit 2.56.1.2 (Git CLI Portable Win x64)",
+      "version": "2.56.1.2",
+      "tier": "free",
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip"
+    },
+    {
+      "id": "composer-latest",
+      "category": "tools",
+      "name": "Composer 2.11.4 (PHP Dependency Manager)",
+      "version": "2.11.4",
+      "tier": "free",
+      "url": "https://getcomposer.org/download/latest-stable/composer.phar"
+    },
+    {
+      "id": "laravel",
+      "category": "webapp",
+      "name": "Laravel 13 (PHP Framework - Terbaru)",
+      "version": "13.x",
+      "tier": "free",
+      "url": "composer://laravel/laravel"
+    },
+    {
+      "id": "laravel-12",
+      "category": "webapp",
+      "name": "Laravel 12 (PHP Framework - PHP 8.2+)",
+      "version": "12.*",
+      "tier": "free",
+      "url": "composer://laravel/laravel:12.*"
+    },
+    {
+      "id": "laravel-11",
+      "category": "webapp",
+      "name": "Laravel 11 (PHP Framework - Legacy/EOL)",
+      "version": "11.*",
+      "tier": "free",
+      "url": "composer://laravel/laravel:11.*"
+    },
     {
       "id": "drupal",
       "category": "webapp",
