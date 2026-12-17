@@ -138,6 +138,14 @@
       "tier": "free",
       "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip"
     },
+    {
+      "id": "github-desktop",
+      "category": "tools",
+      "name": "GitHub Desktop (Official App - Per User)",
+      "version": "latest",
+      "tier": "free",
+      "url": "external://https://desktop.github.com/"
+    },
 
     {
       "id": "drupal",
