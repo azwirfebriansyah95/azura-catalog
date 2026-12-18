@@ -1,6 +1,6 @@
 {
   "latest_version": "2.1.0",
-  "release_date": "2027-01-20",
+  "release_date": "2026-12-17",
   "download_url": "https://github.com/azwirfebriansyah95/azura-catalog/releases/download/v2.1.0/Azura.exe",
-  "changelog": "- Peningkatan performa ServiceOrchestrator\n- Dukungan PHP 8.5 & MariaDB terbaru\n- Perbaikan deteksi port otomatis"
+  "changelog": "- Integrasi Laravel (Composer), Composer CLI, dan MinGit di Katalog Online\n- Integrasi GitHub Desktop dengan peluncuran aman tanpa hak Administrator\n- Perlindungan config.json pengguna lama saat upgrade melalui installer v2.1.0\n- Perbaikan konflik dan sinkronisasi catalog.json"
 }
