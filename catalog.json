@@ -1,13 +1,29 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-21",
   "packages": [
     {
       "id": "apache-2.4.72",
       "category": "webserver",
       "name": "Apache HTTP Server 2.4.72 (Win64 VS18)",
       "version": "2.4.72",
-      "tier": "free",
+      "tier": "supporter",
       "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip"
+    },
+    {
+      "id": "nginx-1.30.9",
+      "category": "webserver",
+      "name": "Nginx 1.30.9 (Terbaru)",
+      "version": "1.30.9",
+      "tier": "supporter",
+      "url": "https://nginx.org/download/nginx-1.30.9.zip"
+    },
+    {
+      "id": "nginx-1.28.3",
+      "category": "webserver",
+      "name": "Nginx 1.28.3 (Stabil)",
+      "version": "1.28.3",
+      "tier": "free",
+      "url": "https://nginx.org/download/nginx-1.28.3.zip"
     },
     {
       "id": "nginx-1.26.2",
@@ -17,6 +33,7 @@
       "tier": "free",
       "url": "https://nginx.org/download/nginx-1.26.2.zip"
     },
+
     {
       "id": "php-8.5.0",
       "category": "php",
@@ -24,6 +41,14 @@
       "version": "8.5.0",
       "tier": "supporter",
       "url": "https://windows.php.net/downloads/releases/php-8.5.0-nts-Win32-vs17-x64.zip"
+    },
+    {
+      "id": "php-8.4.28",
+      "category": "php",
+      "name": "PHP 8.4.28 (NTS x64)",
+      "version": "8.4.28",
+      "tier": "free",
+      "url": "https://windows.php.net/downloads/releases/archives/php-8.4.28-nts-Win32-vs17-x64.zip"
     },
     {
       "id": "php-8.3.14",
@@ -34,20 +59,29 @@
       "url": "https://windows.php.net/downloads/releases/archives/php-8.3.14-nts-Win32-vs16-x64.zip"
     },
     {
-      "id": "php-8.2-nts",
+      "id": "php-8.2.26",
       "category": "php",
-      "name": "PHP 8.2 (NTS x64)",
-      "version": "8.2.x",
+      "name": "PHP 8.2.26 (NTS x64)",
+      "version": "8.2.26",
       "tier": "free",
-      "url": "https://windows.php.net/downloads/releases/archives/php-8.2.<patch>-nts-Win32-vs16-x64.zip"
+      "url": "https://windows.php.net/downloads/releases/archives/php-8.2.26-nts-Win32-vs16-x64.zip"
+    },
+
+    {
+      "id": "node-v26.15.0",
+      "category": "nodejs",
+      "name": "Node.js 26.15.0 (Win x64 - Terbaru)",
+      "version": "26.15.0",
+      "tier": "supporter",
+      "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip"
     },
     {
-      "id": "php-8.1-nts",
-      "category": "php",
-      "name": "PHP 8.1 (NTS x64)",
-      "version": "8.1.x",
+      "id": "node-v24.24.0",
+      "category": "nodejs",
+      "name": "Node.js 24.24.0 LTS (Win x64)",
+      "version": "24.24.0",
       "tier": "free",
-      "url": "https://windows.php.net/downloads/releases/archives/php-8.1.<patch>-nts-Win32-vs16-x64.zip"
+      "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip"
     },
     {
       "id": "node-v24.22.1",
@@ -57,13 +91,23 @@
       "tier": "free",
       "url": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-win-x64.zip"
     },
+
     {
       "id": "go1.27.5",
       "category": "golang",
-      "name": "Go (Golang) 1.27.5 (Win x64)",
+      "name": "Go (Golang) 1.27.5 (Win x64 - Terbaru)",
       "version": "1.27.5",
-      "tier": "free",
+      "tier": "supporter",
       "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip"
+    },
+
+    {
+      "id": "mariadb-11.8.10",
+      "category": "mysql",
+      "name": "MariaDB 11.8.10 (Win x64 - Terbaru)",
+      "version": "11.8.10",
+      "tier": "supporter",
+      "url": "https://archive.mariadb.org/mariadb-11.8.10/winx64-packages/mariadb-11.8.10-winx64.zip"
     },
     {
       "id": "mariadb-11.4.4",
@@ -73,37 +117,49 @@
       "tier": "free",
       "url": "https://archive.mariadb.org/mariadb-11.4.4/winx64-packages/mariadb-11.4.4-winx64.zip"
     },
+
     {
       "id": "postgres-18.7",
       "category": "postgres",
-      "name": "PostgreSQL 18.7 (Win x64)",
+      "name": "PostgreSQL 18.7 (Win x64 - Terbaru)",
       "version": "18.7",
       "tier": "supporter",
       "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-4-windows-x64-binaries.zip"
     },
+
     {
       "id": "mongodb-windows-x86_64-8.0.21",
       "category": "mongodb",
-      "name": "MongoDB Community 8.0.21 (Win x64)",
+      "name": "MongoDB Community 8.0.21 (Win x64 - Terbaru)",
       "version": "8.0.21",
       "tier": "supporter",
       "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.21.zip"
     },
+
     {
       "id": "pocketbase_0.40.6",
       "category": "pocketbase",
-      "name": "PocketBase 0.40.6 (Win x64)",
+      "name": "PocketBase 0.40.6 (Win x64 - Terbaru)",
       "version": "0.40.6",
-      "tier": "free",
+      "tier": "supporter",
       "url": "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_windows_amd64.zip"
     },
+
     {
       "id": "phpmyadmin-5.3.0",
       "category": "phpmyadmin",
-      "name": "phpMyAdmin 5.3.0",
+      "name": "phpMyAdmin 5.3.0 (Terbaru)",
       "version": "5.3.0",
       "tier": "supporter",
       "url": "https://files.phpmyadmin.net/phpMyAdmin/5.3.0/phpMyAdmin-5.3.0-all-languages.zip"
+    },
+    {
+      "id": "phpmyadmin-5.2.3",
+      "category": "phpmyadmin",
+      "name": "phpMyAdmin 5.2.3",
+      "version": "5.2.3",
+      "tier": "free",
+      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip"
     },
     {
       "id": "phpmyadmin-5.2.1",
@@ -113,52 +169,54 @@
       "tier": "free",
       "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip"
     },
+
     {
-      "id": "vscode-portable-x64",
+      "id": "composer-latest",
       "category": "tools",
-      "name": "Visual Studio Code Portable (Win x64)",
-      "version": "latest",
-      "tier": "free",
-      "url": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-archive"
-    },
-    {
-      "id": "dbeaver-ce-26.3.0",
-      "category": "tools",
-      "name": "DBeaver Community 26.3.0 (Win x64)",
-      "version": "26.3.0",
-      "tier": "free",
-      "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip"
-    },
-    {
-      "id": "github-desktop",
-      "category": "tools",
-      "name": "GitHub Desktop (Official App - Per User)",
-      "version": "latest",
-      "tier": "free",
-      "url": "external://https://desktop.github.com/"
+      "name": "Composer 2.11.4 (PHP Dependency Manager)",
+      "version": "2.11.4",
+      "tier": "supporter",
+      "url": "https://getcomposer.org/download/latest-stable/composer.phar"
     },
     {
       "id": "mingit-win64",
       "category": "tools",
       "name": "MinGit 2.56.1.2 (Git CLI Portable Win x64)",
       "version": "2.56.1.2",
-      "tier": "free",
+      "tier": "supporter",
       "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip"
     },
     {
-      "id": "composer-latest",
+      "id": "dbeaver-ce-26.3.0",
       "category": "tools",
-      "name": "Composer 2.11.4 (PHP Dependency Manager)",
-      "version": "2.11.4",
-      "tier": "free",
-      "url": "https://getcomposer.org/download/latest-stable/composer.phar"
+      "name": "DBeaver Community 26.3.0 (Win x64)",
+      "version": "26.3.0",
+      "tier": "supporter",
+      "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip"
     },
+    {
+      "id": "vscode-portable-x64",
+      "category": "tools",
+      "name": "Visual Studio Code Portable (Win x64)",
+      "version": "latest",
+      "tier": "supporter",
+      "url": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-archive"
+    },
+    {
+      "id": "github-desktop",
+      "category": "tools",
+      "name": "GitHub Desktop (Official App - Per User)",
+      "version": "latest",
+      "tier": "supporter",
+      "url": "external://https://desktop.github.com/"
+    },
+
     {
       "id": "laravel",
       "category": "webapp",
       "name": "Laravel 13 (PHP Framework - Terbaru)",
       "version": "13.x",
-      "tier": "free",
+      "tier": "supporter",
       "url": "composer://laravel/laravel"
     },
     {
@@ -182,7 +240,7 @@
       "category": "webapp",
       "name": "Drupal (CMS)",
       "version": "11.x",
-      "tier": "free",
+      "tier": "supporter",
       "url": "https://www.drupal.org/download-latest/zip"
     },
     {
@@ -198,7 +256,7 @@
       "category": "webapp",
       "name": "WordPress (CMS)",
       "version": "7.2",
-      "tier": "free",
+      "tier": "supporter",
       "url": "https://wordpress.org/latest.zip"
     },
     {
@@ -214,7 +272,7 @@
       "category": "webapp",
       "name": "Joomla! (CMS)",
       "version": "6.2.2",
-      "tier": "free",
+      "tier": "supporter",
       "url": "https://github.com/joomla/joomla-cms/releases/download/6.2.2/Joomla_6.2.2-Stable-Full_Package.zip"
     },
     {
@@ -230,7 +288,7 @@
       "category": "webapp",
       "name": "Grav (Flat-File CMS)",
       "version": "2.0.x",
-      "tier": "free",
+      "tier": "supporter",
       "url": "https://getgrav.org/download/core/grav-admin/latest"
     }
   ]
