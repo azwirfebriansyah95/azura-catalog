@@ -1,295 +1,640 @@
 {
   "updated_at": "2026-12-21",
-  "packages": [
-    {
-      "id": "apache-2.4.72",
-      "category": "webserver",
-      "name": "Apache HTTP Server 2.4.72 (Win64 VS18)",
-      "version": "2.4.72",
-      "tier": "supporter",
-      "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip"
-    },
-    {
-      "id": "nginx-1.30.9",
-      "category": "webserver",
-      "name": "Nginx 1.30.9 (Terbaru)",
-      "version": "1.30.9",
-      "tier": "supporter",
-      "url": "https://nginx.org/download/nginx-1.30.9.zip"
-    },
-    {
-      "id": "nginx-1.28.3",
-      "category": "webserver",
-      "name": "Nginx 1.28.3 (Stabil)",
-      "version": "1.28.3",
-      "tier": "free",
-      "url": "https://nginx.org/download/nginx-1.28.3.zip"
-    },
-    {
-      "id": "nginx-1.26.2",
-      "category": "webserver",
-      "name": "Nginx 1.26.2 (Stabil)",
-      "version": "1.26.2",
-      "tier": "free",
-      "url": "https://nginx.org/download/nginx-1.26.2.zip"
-    },
-
-    {
-      "id": "php-8.5.0",
-      "category": "php",
-      "name": "PHP 8.5.0 (NTS x64 - Terbaru)",
-      "version": "8.5.0",
-      "tier": "supporter",
-      "url": "https://windows.php.net/downloads/releases/php-8.5.0-nts-Win32-vs17-x64.zip"
-    },
-    {
-      "id": "php-8.4.28",
-      "category": "php",
-      "name": "PHP 8.4.28 (NTS x64)",
-      "version": "8.4.28",
-      "tier": "free",
-      "url": "https://windows.php.net/downloads/releases/archives/php-8.4.28-nts-Win32-vs17-x64.zip"
-    },
-    {
-      "id": "php-8.3.14",
-      "category": "php",
-      "name": "PHP 8.3.14 (NTS x64 - LTS)",
-      "version": "8.3.14",
-      "tier": "free",
-      "url": "https://windows.php.net/downloads/releases/archives/php-8.3.14-nts-Win32-vs16-x64.zip"
-    },
-    {
-      "id": "php-8.2.26",
-      "category": "php",
-      "name": "PHP 8.2.26 (NTS x64)",
-      "version": "8.2.26",
-      "tier": "free",
-      "url": "https://windows.php.net/downloads/releases/archives/php-8.2.26-nts-Win32-vs16-x64.zip"
-    },
-
-    {
-      "id": "node-v26.15.0",
-      "category": "nodejs",
-      "name": "Node.js 26.15.0 (Win x64 - Terbaru)",
-      "version": "26.15.0",
-      "tier": "supporter",
-      "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip"
-    },
-    {
-      "id": "node-v24.24.0",
-      "category": "nodejs",
-      "name": "Node.js 24.24.0 LTS (Win x64)",
-      "version": "24.24.0",
-      "tier": "free",
-      "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip"
-    },
-    {
-      "id": "node-v24.22.1",
-      "category": "nodejs",
-      "name": "Node.js 24.22.1 LTS (Win x64)",
-      "version": "24.22.1",
-      "tier": "free",
-      "url": "https://nodejs.org/dist/v24.22.1/node-v24.22.1-win-x64.zip"
-    },
-
-    {
-      "id": "go1.27.5",
-      "category": "golang",
-      "name": "Go (Golang) 1.27.5 (Win x64 - Terbaru)",
-      "version": "1.27.5",
-      "tier": "supporter",
-      "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip"
-    },
-
-    {
-      "id": "mariadb-11.8.10",
-      "category": "mysql",
-      "name": "MariaDB 11.8.10 (Win x64 - Terbaru)",
-      "version": "11.8.10",
-      "tier": "supporter",
-      "url": "https://archive.mariadb.org/mariadb-11.8.10/winx64-packages/mariadb-11.8.10-winx64.zip"
-    },
-    {
-      "id": "mariadb-11.4.4",
-      "category": "mysql",
-      "name": "MariaDB 11.4.4 LTS (Win x64)",
-      "version": "11.4.4",
-      "tier": "free",
-      "url": "https://archive.mariadb.org/mariadb-11.4.4/winx64-packages/mariadb-11.4.4-winx64.zip"
-    },
-
-    {
-      "id": "postgres-18.7",
-      "category": "postgres",
-      "name": "PostgreSQL 18.7 (Win x64 - Terbaru)",
-      "version": "18.7",
-      "tier": "supporter",
-      "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-4-windows-x64-binaries.zip"
-    },
-
-    {
-      "id": "mongodb-windows-x86_64-8.0.21",
-      "category": "mongodb",
-      "name": "MongoDB Community 8.0.21 (Win x64 - Terbaru)",
-      "version": "8.0.21",
-      "tier": "supporter",
-      "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.21.zip"
-    },
-
-    {
-      "id": "pocketbase_0.40.6",
-      "category": "pocketbase",
-      "name": "PocketBase 0.40.6 (Win x64 - Terbaru)",
-      "version": "0.40.6",
-      "tier": "supporter",
-      "url": "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_windows_amd64.zip"
-    },
-
-    {
-      "id": "phpmyadmin-5.3.0",
-      "category": "phpmyadmin",
-      "name": "phpMyAdmin 5.3.0 (Terbaru)",
-      "version": "5.3.0",
-      "tier": "supporter",
-      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.3.0/phpMyAdmin-5.3.0-all-languages.zip"
-    },
-    {
-      "id": "phpmyadmin-5.2.3",
-      "category": "phpmyadmin",
-      "name": "phpMyAdmin 5.2.3",
-      "version": "5.2.3",
-      "tier": "free",
-      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip"
-    },
-    {
-      "id": "phpmyadmin-5.2.1",
-      "category": "phpmyadmin",
-      "name": "phpMyAdmin 5.2.1",
-      "version": "5.2.1",
-      "tier": "free",
-      "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip"
-    },
-
-    {
-      "id": "composer-latest",
-      "category": "tools",
-      "name": "Composer 2.11.4 (PHP Dependency Manager)",
-      "version": "2.11.4",
-      "tier": "supporter",
-      "url": "https://getcomposer.org/download/latest-stable/composer.phar"
-    },
-    {
-      "id": "mingit-win64",
-      "category": "tools",
-      "name": "MinGit 2.56.1.2 (Git CLI Portable Win x64)",
-      "version": "2.56.1.2",
-      "tier": "supporter",
-      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip"
-    },
-    {
-      "id": "dbeaver-ce-26.3.0",
-      "category": "tools",
-      "name": "DBeaver Community 26.3.0 (Win x64)",
-      "version": "26.3.0",
-      "tier": "supporter",
-      "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip"
-    },
-    {
-      "id": "vscode-portable-x64",
-      "category": "tools",
-      "name": "Visual Studio Code Portable (Win x64)",
-      "version": "latest",
-      "tier": "supporter",
-      "url": "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-archive"
-    },
-    {
-      "id": "github-desktop",
-      "category": "tools",
-      "name": "GitHub Desktop (Official App - Per User)",
-      "version": "latest",
-      "tier": "supporter",
-      "url": "external://https://desktop.github.com/"
-    },
-
-    {
-      "id": "laravel",
-      "category": "webapp",
-      "name": "Laravel 13 (PHP Framework - Terbaru)",
-      "version": "13.x",
-      "tier": "supporter",
-      "url": "composer://laravel/laravel"
-    },
-    {
-      "id": "laravel-12",
-      "category": "webapp",
-      "name": "Laravel 12 (PHP Framework - PHP 8.2+)",
-      "version": "12.*",
-      "tier": "free",
-      "url": "composer://laravel/laravel:12.*"
-    },
-    {
-      "id": "laravel-11",
-      "category": "webapp",
-      "name": "Laravel 11 (PHP Framework - Legacy/EOL)",
-      "version": "11.*",
-      "tier": "free",
-      "url": "composer://laravel/laravel:11.*"
-    },
-    {
-      "id": "drupal",
-      "category": "webapp",
-      "name": "Drupal (CMS)",
-      "version": "11.x",
-      "tier": "supporter",
-      "url": "https://www.drupal.org/download-latest/zip"
-    },
-    {
-      "id": "prestashop",
-      "category": "webapp",
-      "name": "PrestaShop (E-Commerce)",
-      "version": "8.2.7",
-      "tier": "supporter",
-      "url": "https://github.com/PrestaShop/PrestaShop/releases/download/8.2.7/prestashop_8.2.7.zip"
-    },
-    {
-      "id": "wordpress",
-      "category": "webapp",
-      "name": "WordPress (CMS)",
-      "version": "7.2",
-      "tier": "supporter",
-      "url": "https://wordpress.org/latest.zip"
-    },
-    {
-      "id": "ghost",
-      "category": "webapp",
-      "name": "Ghost (Node.js Publishing CMS)",
-      "version": "6.83.0",
-      "tier": "supporter",
-      "url": "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.83.0.zip"
-    },
-    {
-      "id": "joomla",
-      "category": "webapp",
-      "name": "Joomla! (CMS)",
-      "version": "6.2.2",
-      "tier": "supporter",
-      "url": "https://github.com/joomla/joomla-cms/releases/download/6.2.2/Joomla_6.2.2-Stable-Full_Package.zip"
-    },
-    {
-      "id": "craft-cms",
-      "category": "webapp",
-      "name": "Craft CMS",
-      "version": "5.x",
-      "tier": "supporter",
-      "url": "https://craftcms.com/latest.zip?accept_license=yes"
-    },
-    {
-      "id": "grav",
-      "category": "webapp",
-      "name": "Grav (Flat-File CMS)",
-      "version": "2.0.x",
-      "tier": "supporter",
-      "url": "https://getgrav.org/download/core/grav-admin/latest"
-    }
-  ]
+  "packages": {
+    "webserver": [
+      {
+        "id": "apache",
+        "name": "Apache HTTP Server (Apache Lounge)",
+        "versions": [
+          {
+            "version": "2.4.72",
+            "label": "Apache 2.4.72 (Win64 VS18 - Terbaru)",
+            "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip",
+            "tier": "supporter",
+            "notes": "Memerlukan VC++ Redistributable 2017-2026 (14.52.37029). Disarankan mirror mandiri karena Apache Lounge menghapus build lama."
+          },
+          {
+            "version": "2.4.66",
+            "label": "Apache 2.4.66 (Win64 Last VS17)",
+            "url": "https://www.apachelounge.com/download/VS17/binaries/httpd-2.4.66-251206-win64-VS17.zip",
+            "tier": "free",
+            "notes": "Rilis terakhir cabang VS17; cocok dipasangkan dengan PHP 8.4/8.5 VS17."
+          },
+          {
+            "version": "2.4.59",
+            "label": "Apache 2.4.59 (Win64 VS17 - Cek ketersediaan)",
+            "url": "https://www.apachelounge.com/download/VS17/binaries/httpd-2.4.59-240605-win64-VS17.zip",
+            "tier": "free",
+            "notes": "Cek HTTP 200 dulu; alternatif legacy VS16/VC15 tersedia di https://www.apachelounge.com/download/additional/."
+          }
+        ]
+      },
+      {
+        "id": "nginx",
+        "name": "Nginx",
+        "versions": [
+          {
+            "version": "1.31.11",
+            "label": "Nginx 1.31.11 (Mainline)",
+            "url": "https://nginx.org/download/nginx-1.31.11.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "1.30.9",
+            "label": "Nginx 1.30.9 (Stable)",
+            "url": "https://nginx.org/download/nginx-1.30.9.zip",
+            "tier": "free"
+          },
+          {
+            "version": "1.28.3",
+            "label": "Nginx 1.28.3 (Legacy Stable)",
+            "url": "https://nginx.org/download/nginx-1.28.3.zip",
+            "tier": "free"
+          },
+          {
+            "version": "1.26.3",
+            "label": "Nginx 1.26.3",
+            "url": "https://nginx.org/download/nginx-1.26.3.zip",
+            "tier": "free"
+          },
+          {
+            "version": "1.24.0",
+            "label": "Nginx 1.24.0",
+            "url": "https://nginx.org/download/nginx-1.24.0.zip",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "php": [
+      {
+        "id": "php",
+        "name": "PHP (NTS x64 Windows)",
+        "versions": [
+          {
+            "version": "8.6.1",
+            "label": "PHP 8.6.1 NTS x64 (VS18 - Terbaru)",
+            "url": "https://downloads.php.net/~windows/releases/php-8.6.1-nts-Win32-vs18-x64.zip",
+            "rolling_url": "https://downloads.php.net/~windows/releases/latest/php-8.6-nts-Win32-vs18-x64-latest.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "8.5.14",
+            "label": "PHP 8.5.14 NTS x64 (VS17)",
+            "url": "https://downloads.php.net/~windows/releases/php-8.5.14-nts-Win32-vs17-x64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "8.4.29",
+            "label": "PHP 8.4.29 NTS x64 (VS17)",
+            "url": "https://downloads.php.net/~windows/releases/php-8.4.29-nts-Win32-vs17-x64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "8.3.38",
+            "label": "PHP 8.3.38 NTS x64 (VS16)",
+            "url": "https://downloads.php.net/~windows/releases/php-8.3.38-nts-Win32-vs16-x64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "8.2.37",
+            "label": "PHP 8.2.37 NTS x64 (VS16 - EOL 31 Des 2026)",
+            "url": "https://downloads.php.net/~windows/releases/php-8.2.37-nts-Win32-vs16-x64.zip",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "nodejs": [
+      {
+        "id": "nodejs",
+        "name": "Node.js",
+        "versions": [
+          {
+            "version": "26.15.1",
+            "label": "Node.js 26.15.1 (Current)",
+            "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "24.24.0",
+            "label": "Node.js 24.24.0 (LTS)",
+            "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "22.23.3",
+            "label": "Node.js 22.23.3 (LTS)",
+            "url": "https://nodejs.org/dist/v22.23.3/node-v22.23.3-win-x64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "20.20.2",
+            "label": "Node.js 20.20.2",
+            "url": "https://nodejs.org/dist/v20.20.2/node-v20.20.2-win-x64.zip",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "golang": [
+      {
+        "id": "golang",
+        "name": "Go (Golang)",
+        "versions": [
+          {
+            "version": "1.27.5",
+            "label": "Go 1.27.5 (Verifikasi di go.dev/dl/)",
+            "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "1.26.12",
+            "label": "Go 1.26.12",
+            "url": "https://go.dev/dl/go1.26.12.windows-amd64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "1.25.13",
+            "label": "Go 1.25.13",
+            "url": "https://go.dev/dl/go1.25.13.windows-amd64.zip",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "mysql": [
+      {
+        "id": "mariadb",
+        "name": "MariaDB Community Server",
+        "versions": [
+          {
+            "version": "12.3.4",
+            "label": "MariaDB 12.3.4 LTS (EOL Mei 2029)",
+            "url": "https://archive.mariadb.org/mariadb-12.3.4/winx64-packages/mariadb-12.3.4-winx64.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "11.8.10",
+            "label": "MariaDB 11.8.10 LTS (EOL Jun 2028)",
+            "url": "https://archive.mariadb.org/mariadb-11.8.10/winx64-packages/mariadb-11.8.10-winx64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "11.4.14",
+            "label": "MariaDB 11.4.14 LTS (EOL Mei 2029)",
+            "url": "https://archive.mariadb.org/mariadb-11.4.14/winx64-packages/mariadb-11.4.14-winx64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "10.11.20",
+            "label": "MariaDB 10.11.20 LTS (EOL Feb 2028)",
+            "url": "https://archive.mariadb.org/mariadb-10.11.20/winx64-packages/mariadb-10.11.20-winx64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "10.6.28",
+            "label": "MariaDB 10.6.28 (Final - EOL Jul 2026)",
+            "url": "https://archive.mariadb.org/mariadb-10.6.28/winx64-packages/mariadb-10.6.28-winx64.zip",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "postgres": [
+      {
+        "id": "postgresql",
+        "name": "PostgreSQL (EDB Portable Binaries)",
+        "versions": [
+          {
+            "version": "19.0-4",
+            "label": "PostgreSQL 19.0-4",
+            "url": "https://get.enterprisedb.com/postgresql/postgresql-19.0-4-windows-x64-binaries.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "18.7-3",
+            "label": "PostgreSQL 18.7-3",
+            "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-3-windows-x64-binaries.zip",
+            "tier": "free"
+          },
+          {
+            "version": "17.12-1",
+            "label": "PostgreSQL 17.12-1",
+            "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-1-windows-x64-binaries.zip",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "mongodb": [
+      {
+        "id": "mongodb",
+        "name": "MongoDB Community Server",
+        "versions": [
+          {
+            "version": "9.0.9",
+            "label": "MongoDB 9.0.9",
+            "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.9.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "8.3.18",
+            "label": "MongoDB 8.3.18",
+            "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.3.18.zip",
+            "tier": "free"
+          },
+          {
+            "version": "8.2.12",
+            "label": "MongoDB 8.2.12",
+            "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.2.12.zip",
+            "tier": "free"
+          },
+          {
+            "version": "8.0.40",
+            "label": "MongoDB 8.0.40",
+            "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.40.zip",
+            "tier": "free"
+          },
+          {
+            "version": "7.0.50",
+            "label": "MongoDB 7.0.50",
+            "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-7.0.50.zip",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "pocketbase": [
+      {
+        "id": "pocketbase",
+        "name": "PocketBase",
+        "versions": [
+          {
+            "version": "0.40.6",
+            "label": "PocketBase 0.40.6 (Latest)",
+            "url": "https://github.com/pocketbase/pocketbase/releases/download/v0.40.6/pocketbase_0.40.6_windows_amd64.zip",
+            "tier": "supporter",
+            "notes": "Tambah 2-4 tag versi lama langsung dari https://github.com/pocketbase/pocketbase/releases."
+          }
+        ]
+      }
+    ],
+    "phpmyadmin": [
+      {
+        "id": "phpmyadmin",
+        "name": "phpMyAdmin",
+        "versions": [
+          {
+            "version": "5.2.3",
+            "label": "phpMyAdmin 5.2.3 (Latest Stable)",
+            "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.3/phpMyAdmin-5.2.3-all-languages.zip",
+            "rolling_url": "https://www.phpmyadmin.net/downloads/phpMyAdmin-latest-all-languages.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "5.2.2",
+            "label": "phpMyAdmin 5.2.2",
+            "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.2/phpMyAdmin-5.2.2-all-languages.zip",
+            "tier": "free"
+          },
+          {
+            "version": "5.2.1",
+            "label": "phpMyAdmin 5.2.1",
+            "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip",
+            "tier": "free"
+          },
+          {
+            "version": "5.2.0",
+            "label": "phpMyAdmin 5.2.0",
+            "url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.0/phpMyAdmin-5.2.0-all-languages.zip",
+            "tier": "free"
+          },
+          {
+            "version": "5.1.4",
+            "label": "phpMyAdmin 5.1.4 (Legacy 5.1)",
+            "url": "https://files.phpmyadmin.net/phpMyAdmin/5.1.4/phpMyAdmin-5.1.4-all-languages.zip",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "id": "composer",
+        "name": "Composer",
+        "versions": [
+          {
+            "version": "2.11.4",
+            "label": "Composer 2.11.4 (Latest)",
+            "url": "https://getcomposer.org/download/2.11.4/composer.phar",
+            "rolling_url": "https://getcomposer.org/download/latest-stable/composer.phar",
+            "tier": "supporter"
+          },
+          {
+            "version": "2.11.3",
+            "label": "Composer 2.11.3",
+            "url": "https://getcomposer.org/download/2.11.3/composer.phar",
+            "tier": "free"
+          },
+          {
+            "version": "2.11.2",
+            "label": "Composer 2.11.2",
+            "url": "https://getcomposer.org/download/2.11.2/composer.phar",
+            "tier": "free"
+          }
+        ]
+      },
+      {
+        "id": "mingit",
+        "name": "MinGit (Portable Git)",
+        "versions": [
+          {
+            "version": "2.56.0.4",
+            "label": "MinGit 2.56.0.windows.4",
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/MinGit-2.56.0.4-64-bit.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "2.56.0.1",
+            "label": "MinGit 2.56.0.windows.1",
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.1/MinGit-2.56.0-64-bit.zip",
+            "tier": "free"
+          },
+          {
+            "version": "2.52.0.1",
+            "label": "MinGit 2.52.0.windows.1",
+            "url": "https://github.com/git-for-windows/git/releases/download/v2.52.0.windows.1/MinGit-2.52.0-64-bit.zip",
+            "tier": "free"
+          }
+        ]
+      },
+      {
+        "id": "dbeaver",
+        "name": "DBeaver Community",
+        "versions": [
+          {
+            "version": "26.3.1",
+            "label": "DBeaver CE 26.3.1 (Latest GA)",
+            "url": "https://dbeaver.io/files/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "26.2.5",
+            "label": "DBeaver CE 26.2.5",
+            "url": "https://dbeaver.io/files/26.2.5/dbeaver-ce-26.2.5-windows-x86_64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "26.2.4",
+            "label": "DBeaver CE 26.2.4",
+            "url": "https://dbeaver.io/files/26.2.4/dbeaver-ce-26.2.4-windows-x86_64.zip",
+            "tier": "free"
+          },
+          {
+            "version": "26.0.3",
+            "label": "DBeaver CE 26.0.3",
+            "url": "https://dbeaver.io/files/26.0.3/dbeaver-ce-26.0.3-windows-x86_64.zip",
+            "tier": "free"
+          }
+        ]
+      },
+      {
+        "id": "vscode",
+        "name": "VS Code Portable",
+        "versions": [
+          {
+            "version": "1.151.1",
+            "label": "VS Code 1.151.1 (Latest Stable)",
+            "url": "https://update.code.visualstudio.com/1.151.1/win32-x64-archive/stable",
+            "rolling_url": "https://update.code.visualstudio.com/latest/win32-x64-archive/stable",
+            "tier": "supporter"
+          },
+          {
+            "version": "1.109.5",
+            "label": "VS Code 1.109.5 (Jan 2026)",
+            "url": "https://update.code.visualstudio.com/1.109.5/win32-x64-archive/stable",
+            "tier": "free"
+          }
+        ]
+      },
+      {
+        "id": "github-desktop",
+        "name": "GitHub Desktop",
+        "versions": [
+          {
+            "version": "4.0.1",
+            "label": "GitHub Desktop 4.0.1 (Installer Resmi)",
+            "url": "external://https://github.com/desktop/desktop/releases/tag/release-4.0.1",
+            "tier": "free"
+          }
+        ]
+      }
+    ],
+    "webapp": [
+      {
+        "id": "laravel",
+        "name": "Laravel",
+        "versions": [
+          { "version": "13.*", "label": "Laravel 13.x (PHP 8.3-8.6)", "url": "composer://laravel/laravel:13.*", "tier": "supporter" },
+          { "version": "12.*", "label": "Laravel 12.x (PHP 8.2-8.5)", "url": "composer://laravel/laravel:12.*", "tier": "free" },
+          { "version": "11.*", "label": "Laravel 11.x (PHP 8.2-8.4)", "url": "composer://laravel/laravel:11.*", "tier": "free" },
+          { "version": "10.*", "label": "Laravel 10.x (PHP 8.1-8.3)", "url": "composer://laravel/laravel:10.*", "tier": "free" },
+          { "version": "9.*", "label": "Laravel 9.x (PHP 8.0-8.2)", "url": "composer://laravel/laravel:9.*", "tier": "free" }
+        ]
+      },
+      {
+        "id": "wordpress",
+        "name": "WordPress",
+        "versions": [
+          { "version": "7.2", "label": "WordPress 7.2 (Latest)", "url": "https://wordpress.org/latest.zip", "tier": "supporter" },
+          { "version": "7.1.2", "label": "WordPress 7.1.2", "url": "https://wordpress.org/wordpress-7.1.2.zip", "tier": "free" },
+          { "version": "7.0.9", "label": "WordPress 7.0.9", "url": "https://wordpress.org/wordpress-7.0.9.zip", "tier": "free" },
+          { "version": "6.9.12", "label": "WordPress 6.9.12", "url": "https://wordpress.org/wordpress-6.9.12.zip", "tier": "free" },
+          { "version": "6.8.13", "label": "WordPress 6.8.13", "url": "https://wordpress.org/wordpress-6.8.13.zip", "tier": "free" }
+        ]
+      },
+      {
+        "id": "drupal",
+        "name": "Drupal",
+        "versions": [
+          { "version": "12.0.1", "label": "Drupal 12.0.1", "url": "https://ftp.drupal.org/files/projects/drupal-12.0.1.zip", "tier": "supporter" },
+          { "version": "11.5.1", "label": "Drupal 11.5.1", "url": "https://ftp.drupal.org/files/projects/drupal-11.5.1.zip", "tier": "free" },
+          { "version": "11.5.0", "label": "Drupal 11.5.0", "url": "https://ftp.drupal.org/files/projects/drupal-11.5.0.zip", "tier": "free" },
+          { "version": "11.4.14", "label": "Drupal 11.4.14", "url": "https://ftp.drupal.org/files/projects/drupal-11.4.14.zip", "tier": "free" },
+          { "version": "10.6.24", "label": "Drupal 10.6.24", "url": "https://ftp.drupal.org/files/projects/drupal-10.6.24.zip", "tier": "free" }
+        ]
+      },
+      {
+        "id": "joomla",
+        "name": "Joomla!",
+        "versions": [
+          {
+            "version": "6.2.2",
+            "label": "Joomla! 6.2.2",
+            "url": "https://github.com/joomla/joomla-cms/releases/download/6.2.2/Joomla_6.2.2-Stable-Full_Package.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "6.1.3",
+            "label": "Joomla! 6.1.3 (Cek redirect)",
+            "url": "https://downloads.joomla.org/cms/joomla6/6-1-3/Joomla_6-1-3-Stable-Full_Package.zip?format=zip",
+            "tier": "free"
+          },
+          {
+            "version": "6.0.3",
+            "label": "Joomla! 6.0.3 (Cek redirect)",
+            "url": "https://downloads.joomla.org/cms/joomla6/6-0-3/Joomla_6-0-3-Stable-Full_Package.zip?format=zip",
+            "tier": "free"
+          },
+          {
+            "version": "6.0.0",
+            "label": "Joomla! 6.0.0",
+            "url": "https://github.com/joomla/joomla-cms/releases/download/6.0.0/Joomla_6.0.0-Stable-Full_Package.zip",
+            "tier": "free"
+          }
+        ]
+      },
+      {
+        "id": "prestashop",
+        "name": "PrestaShop",
+        "versions": [
+          {
+            "version": "9.1.5",
+            "label": "PrestaShop 9.1.5",
+            "url": "https://github.com/PrestaShop/PrestaShop/releases/download/9.1.5/prestashop_9.1.5.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "9.0.4",
+            "label": "PrestaShop 9.0.4",
+            "url": "https://github.com/PrestaShop/PrestaShop/releases/download/9.0.4/prestashop_9.0.4.zip",
+            "tier": "free"
+          },
+          {
+            "version": "9.0.3",
+            "label": "PrestaShop 9.0.3",
+            "url": "https://github.com/PrestaShop/PrestaShop/releases/download/9.0.3/prestashop_9.0.3.zip",
+            "tier": "free"
+          },
+          {
+            "version": "9.0.0",
+            "label": "PrestaShop 9.0.0",
+            "url": "https://github.com/PrestaShop/PrestaShop/releases/download/9.0.0/prestashop_9.0.0.zip",
+            "tier": "free"
+          },
+          {
+            "version": "8.2.8",
+            "label": "PrestaShop 8.2.8",
+            "url": "https://github.com/PrestaShop/PrestaShop/releases/download/8.2.8/prestashop_8.2.8.zip",
+            "tier": "free"
+          }
+        ]
+      },
+      {
+        "id": "ghost",
+        "name": "Ghost",
+        "versions": [
+          {
+            "version": "6.81.0",
+            "label": "Ghost v6.81.0 (Source Tag)",
+            "url": "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.81.0.zip",
+            "tier": "supporter"
+          },
+          {
+            "version": "6.79.0",
+            "label": "Ghost v6.79.0 (Source Tag)",
+            "url": "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.79.0.zip",
+            "tier": "free"
+          },
+          {
+            "version": "6.65.0",
+            "label": "Ghost v6.65.0 (Source Tag)",
+            "url": "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.65.0.zip",
+            "tier": "free"
+          },
+          {
+            "version": "6.64.0",
+            "label": "Ghost v6.64.0 (Source Tag)",
+            "url": "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.64.0.zip",
+            "tier": "free"
+          },
+          {
+            "version": "6.7.0",
+            "label": "Ghost v6.7.0 (Source Tag)",
+            "url": "https://github.com/TryGhost/Ghost/archive/refs/tags/v6.7.0.zip",
+            "tier": "free"
+          }
+        ]
+      },
+      {
+        "id": "craftcms",
+        "name": "Craft CMS",
+        "versions": [
+          {
+            "version": "5.12.6",
+            "label": "Craft CMS 5.12.6 (Core Tag)",
+            "url": "https://github.com/craftcms/cms/archive/refs/tags/5.12.6.zip",
+            "tier": "supporter",
+            "notes": "Repo core tanpa vendor; untuk instalasi siap jalan pertimbangkan composer://craftcms/craft."
+          },
+          {
+            "version": "5.12.5",
+            "label": "Craft CMS 5.12.5 (Core Tag)",
+            "url": "https://github.com/craftcms/cms/archive/refs/tags/5.12.5.zip",
+            "tier": "free"
+          },
+          {
+            "version": "5.12.4",
+            "label": "Craft CMS 5.12.4 (Core Tag)",
+            "url": "https://github.com/craftcms/cms/archive/refs/tags/5.12.4.zip",
+            "tier": "free"
+          },
+          {
+            "version": "5.12.3",
+            "label": "Craft CMS 5.12.3 (Core Tag)",
+            "url": "https://github.com/craftcms/cms/archive/refs/tags/5.12.3.zip",
+            "tier": "free"
+          },
+          {
+            "version": "5.12.2",
+            "label": "Craft CMS 5.12.2 (Core Tag)",
+            "url": "https://github.com/craftcms/cms/archive/refs/tags/5.12.2.zip",
+            "tier": "free"
+          }
+        ]
+      },
+      {
+        "id": "grav",
+        "name": "Grav + Admin",
+        "versions": [
+          {
+            "version": "2.2.36",
+            "label": "Grav + Admin 2.2.36 (Latest)",
+            "url": "https://getgrav.org/download/core/grav-admin/2.2.36",
+            "rolling_url": "https://getgrav.org/download/core/grav-admin/latest",
+            "tier": "supporter"
+          },
+          {
+            "version": "2.2.35",
+            "label": "Grav + Admin 2.2.35",
+            "url": "https://getgrav.org/download/core/grav-admin/2.2.35",
+            "tier": "free"
+          },
+          {
+            "version": "2.0.22",
+            "label": "Grav + Admin 2.0.22",
+            "url": "https://getgrav.org/download/core/grav-admin/2.0.22",
+            "tier": "free"
+          },
+          {
+            "version": "1.7.53.12",
+            "label": "Grav + Admin 1.7.53.12 (Classic 1.7)",
+            "url": "https://getgrav.org/download/core/grav-admin/1.7.53.12",
+            "tier": "free"
+          }
+        ]
+      }
+    ]
+  }
 }
